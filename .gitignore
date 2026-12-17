@@ -1,0 +1,6 @@
+app/secret.php
+app/storage.php
+*.log
+*.bak
+.DS_Store
+Thumbs.db
