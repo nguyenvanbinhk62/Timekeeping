@@ -1,4 +1,4 @@
-# Sổ Công v3
+# Timekeeping-v3.3
 
 ## Nâng cấp từ bản cũ
 1. Sao lưu database `chamcong` (phpMyAdmin > Export).
